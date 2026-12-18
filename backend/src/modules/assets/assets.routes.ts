@@ -9,7 +9,7 @@ import QRCode from 'qrcode';
 const publicBase = () => (process.env.PUBLIC_APP_URL ?? process.env.FRONTEND_URL ?? 'http://localhost:3000').replace(/\/$/, '');
 // Accept generated AST-YYYY-NNNN identifiers and established seeded codes
 // such as SCI-MIC-001 / COMP-PC-014, without accepting arbitrary path input.
-const codePattern = /^[A-Z0-9]+(?:-[A-Z0-9]+)*$/;
+const codePattern = /^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*$/;
 
 // Deliberately public and field allow-listed: never return the Prisma asset record here.
 export const publicAssetRouter = Router();
