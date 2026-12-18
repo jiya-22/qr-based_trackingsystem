@@ -1,0 +1,124 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
+}
+
+enum Role {
+  ADMIN
+  DEPARTMENT_HEAD
+  STAFF
+}
+
+enum AssetStatus {
+  AVAILABLE
+  ALLOTTED
+  MAINTENANCE
+  RETIRED
+}
+
+model User {
+  id             String         @id @default(cuid())
+  name           String
+  email          String         @unique
+  passwordHash   String
+  role           Role           @default(STAFF)
+  departmentId   String?
+  department     Department?    @relation(fields: [departmentId], references: [id], onDelete: Restrict)
+  allotments     Allotment[]    @relation("StaffAllotments")
+  historyAsActor AssetHistory[] @relation("HistoryActor")
+  historyFrom    AssetHistory[] @relation("HistoryPreviousStaff")
+  historyTo      AssetHistory[] @relation("HistoryNewStaff")
+  sessions       AuthSession[]
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
+
+  @@index([departmentId])
+}
+
+model Department {
+  id              String         @id @default(cuid())
+  name            String
+  code            String         @unique
+  users           User[]
+  assets          Asset[]
+  allotments      Allotment[]    @relation("AllotmentDepartment")
+  historyPrevious AssetHistory[] @relation("HistoryPreviousDepartment")
+  historyNew      AssetHistory[] @relation("HistoryNewDepartment")
+  createdAt       DateTime       @default(now())
+}
+
+model Asset {
+  id           String         @id @default(cuid())
+  assetCode    String         @unique
+  name         String
+  category     String
+  purchaseDate DateTime?
+  cost         Decimal?       @db.Decimal(12, 2)
+  departmentId String?
+  department   Department?    @relation(fields: [departmentId], references: [id], onDelete: Restrict)
+  room         String?
+  status       AssetStatus    @default(AVAILABLE)
+  qrCodeRef    String?        @unique
+  allotments   Allotment[]
+  history      AssetHistory[]
+  createdAt    DateTime       @default(now())
+  updatedAt    DateTime       @updatedAt
+
+  @@index([departmentId])
+  @@index([status])
+}
+
+model Allotment {
+  id           String     @id @default(cuid())
+  assetId      String
+  asset        Asset      @relation(fields: [assetId], references: [id], onDelete: Restrict)
+  departmentId String
+  department   Department @relation("AllotmentDepartment", fields: [departmentId], references: [id], onDelete: Restrict)
+  staffId      String?
+  staff        User?      @relation("StaffAllotments", fields: [staffId], references: [id], onDelete: Restrict)
+  assignedAt   DateTime   @default(now())
+  returnedAt   DateTime?
+  createdAt    DateTime   @default(now())
+
+  @@index([assetId])
+  @@index([departmentId])
+  @@index([staffId])
+}
+
+model AssetHistory {
+  id                   String      @id @default(cuid())
+  assetId              String
+  asset                Asset       @relation(fields: [assetId], references: [id], onDelete: Restrict)
+  previousDepartmentId String?
+  previousDepartment   Department? @relation("HistoryPreviousDepartment", fields: [previousDepartmentId], references: [id], onDelete: Restrict)
+  newDepartmentId      String?
+  newDepartment        Department? @relation("HistoryNewDepartment", fields: [newDepartmentId], references: [id], onDelete: Restrict)
+  previousStaffId      String?
+  previousStaff        User?       @relation("HistoryPreviousStaff", fields: [previousStaffId], references: [id], onDelete: Restrict)
+  newStaffId           String?
+  newStaff             User?       @relation("HistoryNewStaff", fields: [newStaffId], references: [id], onDelete: Restrict)
+  action               String
+  performedById        String
+  performedBy          User        @relation("HistoryActor", fields: [performedById], references: [id], onDelete: Restrict)
+  timestamp            DateTime    @default(now())
+
+  @@index([assetId, timestamp])
+  @@index([performedById])
+}
+
+// A session row makes logout and server-side revocation effective for JWTs.
+model AuthSession {
+  id        String   @id
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+  @@index([expiresAt])
+}
