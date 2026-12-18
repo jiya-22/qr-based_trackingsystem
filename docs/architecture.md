@@ -39,7 +39,7 @@ All routes below are under `/api`.
 | Module | Routes | Notes |
 |---|---|---|
 | Health | `GET /health` | Public liveness check; does not require a database query. |
-| Auth | `POST /auth/login`, `POST /auth/logout`, `GET /auth/me`, `GET /auth/demo-accounts` | Demo-accounts returns public labels, roles and emails only, never passwords. |
+| Auth | `POST /auth/login`, `POST /auth/logout`, `GET /auth/me`, `GET /auth/demo-accounts` | Demo-accounts returns labels, roles and emails; demo passwords are public too only when `PUBLIC_DEMO_LOGIN=true`. |
 | Public assets | `GET /public/assets/:code` | Field-allowlisted public record; no authentication. |
 | Assets | `GET /assets/qr-labels`, `GET /assets/:id/qr.png`, `POST /assets`, `GET /assets`, `GET /assets/:id`, `PUT /assets/:id`, `DELETE /assets/:id` | Authenticated; role/department scoped. |
 | Allotments | `POST /allotments/allot`, `POST /allotments/transfer`, `POST /allotments/return`; `GET /allotments/lookups`, `GET /allotments`, `GET /allotments/history` | Authenticated; custody writes are manager-only. |
@@ -51,7 +51,7 @@ All routes below are under `/api`.
 - Login compares the submitted password with bcrypt, creates an `AuthSession` row, and signs an HS256 JWT containing subject (user id), session id, role and department id. The token expires after 8 hours with issuer `4arks-api` and audience `4arks-client`.
 - The JWT is placed in the `4arks_session` cookie: `HttpOnly`, `SameSite=Strict`, `Secure` in production, path `/api`.
 - Auth middleware verifies the token and checks that its server-side `AuthSession` still exists and is unexpired, then attaches the user context to the request. Logout deletes the session row and clears the cookie, so revocation takes effect immediately.
-- Login demo shortcuts fetch account emails from `/auth/demo-accounts`; the user must still enter the private password.
+- Login demo shortcuts fetch account emails from `/auth/demo-accounts`. When `PUBLIC_DEMO_LOGIN=true`, the endpoint also publishes demo passwords and the shortcuts fill them; otherwise the user must enter a password separately. Enable public demo login only with disposable demo data.
 
 ## Data model and invariants
 

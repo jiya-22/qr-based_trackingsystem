@@ -5,12 +5,13 @@ import Link from 'next/link';
 import { LockKeyhole } from 'lucide-react';
 import { apiJson, apiRequest, type SessionUser } from '@/lib/api';
 
-type DemoAccount = { label: string; role: string; email: string };
+type DemoAccount = { label: string; role: string; email: string; password?: string };
 const demoLabels = ['Admin', 'Department Head', 'Staff'];
 
 export default function LoginPage() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [demoError, setDemoError] = useState('');
@@ -24,7 +25,8 @@ export default function LoginPage() {
       const account = data.accounts.find(item => item.label === label);
       if (!account) throw new Error('Demo account is not configured.');
       setEmail(account.email);
-      setPassword('');
+      setPassword(account.password ?? '');
+      setShowPassword(false);
       setError('');
     } catch (reason) {
       setDemoError(reason instanceof Error ? reason.message : 'Unable to load demo account.');
@@ -65,7 +67,7 @@ export default function LoginPage() {
           <p className="mt-2 text-sm text-[#697586]">Sign in to your asset tracking account.</p>
           <div className="mt-5 rounded-xl border border-blue-100 bg-blue-50/60 p-4">
             <h2 className="text-sm font-semibold text-[#172033]">Try Demo Account</h2>
-            <p className="mt-1 text-xs text-[#697586]">Evaluation use only. Choose an account, enter its password, then press Login.</p>
+            <p className="mt-1 text-xs text-[#697586]">Evaluation use only. Choose an account to fill its credentials, then press Login. If no password is filled, enter it separately.</p>
             <div className="mt-3 grid grid-cols-3 gap-2">
               {demoLabels.map(label => <button key={label} type="button" disabled={demoBusy || busy} onClick={() => void chooseDemo(label)} className="rounded-lg border border-[#d8dee8] bg-white px-2 py-2 text-xs font-medium hover:border-blue-400 disabled:opacity-60">{label}</button>)}
             </div>
@@ -74,7 +76,8 @@ export default function LoginPage() {
           </div>
           <form onSubmit={submit} className="mt-6 space-y-4" noValidate>
             <label className="block text-sm font-medium">Email<input required type="email" autoComplete="username" value={email} onChange={e => setEmail(e.target.value)} className="mt-1.5 w-full rounded-lg border border-[#d8dee8] px-3 py-2.5 outline-none focus:border-blue-500" placeholder="name@example.com" /></label>
-            <label className="block text-sm font-medium">Password<input required type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} className="mt-1.5 w-full rounded-lg border border-[#d8dee8] px-3 py-2.5 outline-none focus:border-blue-500" /></label>
+            <label className="block text-sm font-medium">Password<input required type={showPassword ? 'text' : 'password'} autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} className="mt-1.5 w-full rounded-lg border border-[#d8dee8] px-3 py-2.5 outline-none focus:border-blue-500" placeholder="Enter your password" /></label>
+            <button type="button" onClick={() => setShowPassword(value => !value)} className="text-xs font-medium text-blue-700 hover:underline">{showPassword ? 'Hide password' : 'Show password'}</button>
             {error && <p role="alert" className="rounded-lg border border-red-100 bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>}
             <button disabled={busy} className="w-full rounded-lg bg-[#1d3557] px-4 py-2.5 font-medium text-white hover:bg-[#284a75] disabled:opacity-60">{busy ? 'Signing in…' : 'Login'}</button>
           </form>

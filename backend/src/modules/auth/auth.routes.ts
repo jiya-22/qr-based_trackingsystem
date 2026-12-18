@@ -33,10 +33,12 @@ authRouter.post('/login', async (req, res, next) => {
 });
 
 authRouter.get('/demo-accounts', (_req, res) => {
+  // Enabling this intentionally publishes demo credentials to all visitors.
+  const publishPasswords = process.env.PUBLIC_DEMO_LOGIN === 'true';
   const accounts = [
-    { label: 'Admin', role: 'ADMIN', email: 'admin@demo.com' },
-    { label: 'Department Head', role: 'DEPARTMENT_HEAD', email: 'hod@demo.com' },
-    { label: 'Staff', role: 'STAFF', email: 'staff@demo.com' },
+    { label: 'Admin', role: 'ADMIN', email: 'admin@demo.com', password: publishPasswords ? process.env.DEMO_ADMIN_PASSWORD : undefined },
+    { label: 'Department Head', role: 'DEPARTMENT_HEAD', email: 'hod@demo.com', password: publishPasswords ? process.env.DEMO_HOD_PASSWORD : undefined },
+    { label: 'Staff', role: 'STAFF', email: 'staff@demo.com', password: publishPasswords ? process.env.DEMO_STAFF_PASSWORD : undefined },
   ];
   res.set('Cache-Control', 'no-store').json({ accounts });
 });

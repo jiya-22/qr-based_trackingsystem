@@ -15,7 +15,7 @@ The shipped frontend uses a top-header workspace shell, while the prototype and 
 - **Operations:** the design has separate Transfer and History screens; live transfer, return and the history timeline all live on `/allotments`, and asset details have no timeline.
 - **Scanner:** the design includes manual tag lookup; live `/scan` is camera-only and opens the public record at `/scan/{assetCode}`.
 - **Reports:** the design includes date ranges, utilization/replacement or trend ideas and PDF actions; live `/reports` uses role-scoped cards, bar rows and tables with Department (Admin only) and Status filters plus CSV export. There is no delete button in the live UI.
-- **Login:** live `/login` has email/password fields and **Try Demo Account** buttons that only fill the email; configured demo passwords must be entered separately.
+- **Login:** `/login` has email/password fields and **Try Demo Account** buttons. The password is filled only when the backend explicitly enables public demo login; otherwise it must be entered separately.
 
 The QR matrices in the design SVGs are illustrative and non-scannable. See [`../docs/WALKTHROUGH_SCRIPT.md`](../docs/WALKTHROUGH_SCRIPT.md) for the live routes and walkthrough flow.
 

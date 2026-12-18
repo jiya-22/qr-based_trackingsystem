@@ -23,7 +23,7 @@ Use the live app for this recording:
 ## Before recording
 
 1. Start both apps from the project root with `npm run dev`; confirm `http://localhost:3000/login` loads and `http://localhost:4000/api/health` returns `{"status":"ok",...}`. Confirm migrations and seed have been applied and that the database is reachable.
-2. Set the three private demo passwords in the backend environment (`DEMO_ADMIN_PASSWORD`, `DEMO_HOD_PASSWORD`, `DEMO_STAFF_PASSWORD`; each at least 16 characters) and run the seed. Have them ready to type or paste while masked. Never display them, `.env` files, or cookies on camera.
+2. Set the three demo passwords in the backend environment (`DEMO_ADMIN_PASSWORD`, `DEMO_HOD_PASSWORD`, `DEMO_STAFF_PASSWORD`; each at least 16 characters) and run the seed. If `PUBLIC_DEMO_LOGIN` is disabled, have them ready to type or paste while masked. Do not display `.env` files or cookies on camera. Public demo login is suitable only for disposable demo data.
 3. Decide how the QR lookup will be scanned. The QR image encodes `PUBLIC_APP_URL` (falling back to `FRONTEND_URL`, then `http://localhost:3000`) plus `/scan/{assetCode}`. Camera access requires HTTPS or localhost. For a smooth laptop demo:
    - Sign in as Admin, open **QR labels**, and print one real label for the seeded available asset `COMP-CHR-031` (Ergonomic lab chair) before recording. Keep it beside the laptop.
    - If you want to scan on a phone instead, set `PUBLIC_APP_URL` to an HTTPS address the phone can open before generating/printing labels, and use HTTPS for the app. A `localhost` QR link will not open on a phone.
@@ -44,7 +44,7 @@ Use the live app for this recording:
 
 **On screen:** `/login`.
 
-**Do:** Under **Try Demo Account**, select **Admin** (email fills with `admin@demo.com`; password is cleared). Enter the private demo password, then select **Login**. The app opens `/` (the dashboard).
+**Do:** Under **Try Demo Account**, select **Admin**. The email fills with `admin@demo.com`; the password also fills when public demo login is enabled. Otherwise, enter the demo password, then select **Login**. The app opens `/` (the dashboard).
 
 **Say:** “I’ll sign in as the Admin. The demo shortcut only fills the Admin email — it never supplies a password. I enter the configured password privately, and the API validates it, creates a server-side session and sets an HttpOnly, SameSite=Strict session cookie. From here, every request is checked against that session and my role.”
 

@@ -40,7 +40,7 @@ The frontend was completed while this design package was being prepared. The run
 | Scanner | Camera area plus manual tag lookup | Camera-only `/scan`; scanning opens the public record at `/scan/{code}` |
 | Dashboards | Sample totals, charts/panels, attention lists | Role-scoped live totals, workspace shortcuts, recently added assets and recent custody activity |
 | Reports | Sample charts, extra metrics, date-range/PDF concepts | Live role-scoped cards, **Assets by department/status** bar rows, department breakdown table, under-repair table, Department (Admin) and Status filters, **Export CSV** |
-| Login | Demo hints and account shortcuts | Email/password form; **Try Demo Account** buttons fill the email only and clear the password |
+| Login | Demo hints and account shortcuts | Email/password form; **Try Demo Account** buttons fill the email and, if public demo login is enabled, the password |
 
 For recording and verification, use [`../../docs/WALKTHROUGH_SCRIPT.md`](../../docs/WALKTHROUGH_SCRIPT.md), which is based on the live routes. See [`../README.md`](../README.md) for the full design-token and prototype notes.
 
