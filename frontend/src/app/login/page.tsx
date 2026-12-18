@@ -1,6 +1,6 @@
 'use client';
 
-import { FormEvent, useState } from 'react';
+import { FormEvent, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { LockKeyhole } from 'lucide-react';
 import { apiJson, apiRequest, type SessionUser } from '@/lib/api';
@@ -16,12 +16,22 @@ export default function LoginPage() {
   const [busy, setBusy] = useState(false);
   const [demoError, setDemoError] = useState('');
   const [demoBusy, setDemoBusy] = useState(false);
+  const [demoAccounts, setDemoAccounts] = useState<DemoAccount[]>([]);
+
+  useEffect(() => {
+    let active = true;
+    apiRequest<{ accounts: DemoAccount[] }>('/auth/demo-accounts')
+      .then(data => { if (active) setDemoAccounts(data.accounts); })
+      .catch(() => { if (active) setDemoError('Could not load demo credentials. Try an account button again.'); });
+    return () => { active = false; };
+  }, []);
 
   async function chooseDemo(label: string) {
     setDemoError('');
     setDemoBusy(true);
     try {
       const data = await apiRequest<{ accounts: DemoAccount[] }>('/auth/demo-accounts');
+      setDemoAccounts(data.accounts);
       const account = data.accounts.find(item => item.label === label);
       if (!account) throw new Error('Demo account is not configured.');
       setEmail(account.email);
@@ -71,6 +81,13 @@ export default function LoginPage() {
             <div className="mt-3 grid grid-cols-3 gap-2">
               {demoLabels.map(label => <button key={label} type="button" disabled={demoBusy || busy} onClick={() => void chooseDemo(label)} className="rounded-lg border border-[#d8dee8] bg-white px-2 py-2 text-xs font-medium hover:border-blue-400 disabled:opacity-60">{label}</button>)}
             </div>
+            {demoAccounts.length > 0 && <div className="mt-4 space-y-3" aria-label="Demo account credentials">
+              {demoAccounts.map(account => <div key={account.email} className="rounded-lg border border-blue-100 bg-white p-3 text-xs text-slate-700">
+                <p className="font-semibold text-slate-900">{account.label}</p>
+                <p className="mt-1 break-all"><span className="font-medium">Username:</span> {account.email}</p>
+                <p className="mt-1 break-all"><span className="font-medium">Password:</span> {account.password ?? 'Enter your demo password'}</p>
+              </div>)}
+            </div>}
             {demoBusy && <p role="status" className="mt-2 text-xs text-slate-600">Loading demo account…</p>}
             {demoError && <p role="alert" className="mt-2 text-xs text-red-700">{demoError}</p>}
           </div>
