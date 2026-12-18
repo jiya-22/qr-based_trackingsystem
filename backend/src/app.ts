@@ -6,6 +6,7 @@ import { authRouter } from './modules/auth/auth.routes.js';
 import { errorHandler } from './lib/errors.js';
 import { assetsRouter, publicAssetRouter } from './modules/assets/assets.routes.js';
 import { allotmentsRouter } from './modules/allotments/allotments.routes.js';
+import { reportsRouter } from './modules/reports/reports.routes.js';
 
 export function createApp() {
   const app = express();
@@ -17,6 +18,10 @@ export function createApp() {
   app.use('/api/public/assets', publicAssetRouter);
   app.use('/api/assets', assetsRouter);
   app.use('/api/allotments', allotmentsRouter);
+  app.use('/api/reports', reportsRouter);
   app.use(errorHandler);
   return app;
 }
+
+const app = createApp();
+export default app;

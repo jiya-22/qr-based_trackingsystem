@@ -84,7 +84,7 @@ allotmentsRouter.get('/', async (req, res, next) => {
   try {
     const actor = req.user!; const f = filters(req.query as Record<string, unknown>);
     if (actor.role === 'DEPARTMENT_HEAD' && f.departmentId && f.departmentId !== actor.departmentId) fail(403, 'FORBIDDEN', 'Cannot view another department.');
-    const where: Prisma.AllotmentWhereInput = { returnedAt: null, ...(actor.role === 'DEPARTMENT_HEAD' ? { departmentId: actor.departmentId ?? '' } : {}), ...(actor.role === 'STAFF' ? { staffId: actor.sub } : {}), ...(f.departmentId ? { departmentId: f.departmentId } : {}), ...(f.staffId ? { staffId: f.staffId } : {}), ...(f.assetId ? { assetId: f.assetId } : {}) };
+    const where: Prisma.AllotmentWhereInput = { returnedAt: null, ...(actor.role === 'DEPARTMENT_HEAD' ? { departmentId: actor.departmentId ?? '' } : {}), ...(f.departmentId ? { departmentId: f.departmentId } : {}), ...(f.staffId ? { staffId: f.staffId } : {}), ...(actor.role === 'STAFF' ? { AND: [{ staffId: actor.sub }] } : {}), ...(f.assetId ? { assetId: f.assetId } : {}) };
     res.json({ data: await prisma.allotment.findMany({ where, orderBy: { assignedAt: 'desc' }, include: { asset: { select: { id: true, name: true, assetCode: true } }, department: { select: { id: true, name: true } }, staff: { select: { id: true, name: true } } } }) });
   } catch (error) { next(error); }
 });

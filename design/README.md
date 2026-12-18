@@ -2,14 +2,29 @@
 
 ## Figma availability
 
-This OpenCode environment exposes no Figma integration or MCP resources. No Figma file or sharing URL has been created. Use `prototype.html` as a visual source of truth while recreating the system in Figma. It is a standalone, navigable HTML prototype (not an editable `.fig` file).
+Figma was checked for this project: no Figma integration/tool or MCP resource is connected in this environment. No Figma file has been created and there is no Figma share URL to provide. `prototype.html` is a standalone, navigable HTML prototype (not an editable Figma file).
 
-## Product frame
+Importable vector screen references and a step-by-step manual handoff are in [`figma-import/README.md`](figma-import/README.md). They extend the visual direction below into individual SVG screens. They are design references, not Figma files and not screenshots of the running app.
+
+### Design references vs. the live app
+
+The shipped frontend uses a top-header workspace shell, while the prototype and SVGs were drawn with a left sidebar and include some concept-only items. Treat the list below as design intent, not as a description of live UI:
+
+- **Shell:** sidebar navigation and account menu in the design; live app has a top header with brand, name/role, **Log out** and horizontal nav tabs.
+- **Asset fields:** the design adds serial, vendor, warranty, condition and custodian concepts; the live form and detail cover name, category, purchase date, cost, room/location, department, status, generated code and QR label only.
+- **Operations:** the design has separate Transfer and History screens; live transfer, return and the history timeline all live on `/allotments`, and asset details have no timeline.
+- **Scanner:** the design includes manual tag lookup; live `/scan` is camera-only and opens the public record at `/scan/{assetCode}`.
+- **Reports:** the design includes date ranges, utilization/replacement or trend ideas and PDF actions; live `/reports` uses role-scoped cards, bar rows and tables with Department (Admin only) and Status filters plus CSV export. There is no delete button in the live UI.
+- **Login:** live `/login` has email/password fields and **Try Demo Account** buttons that only fill the email; configured demo passwords must be entered separately.
+
+The QR matrices in the design SVGs are illustrative and non-scannable. See [`../docs/WALKTHROUGH_SCRIPT.md`](../docs/WALKTHROUGH_SCRIPT.md) for the live routes and walkthrough flow.
+
+## Product frame (design references)
 
 - Desktop baseline: 1440 × 1000; responsive content canvas, 240 px sidebar, 72 px top bar.
 - Tablet: sidebar collapses to icon rail; tables retain key columns and scroll horizontally.
 - Mobile: sidebar becomes a drawer, cards become single column, tables become stacked records, primary actions remain full width.
-- All application screens use the same shell. Login is intentionally outside the shell.
+- In these design references, application screens use the same sidebar shell; the live app uses a top navigation header. Login is outside the workspace shell.
 - Prototype screens are illustrative and use sample data; forms, QR actions and charts are not connected to a backend.
 
 ## Design system
@@ -84,3 +99,5 @@ Shared navigation: Overview, Assets, QR codes, Allotments, Transfers, History, D
 ## Figma handoff
 
 Create Figma pages named **00 Foundations**, **01 Authentication**, **02 Dashboards**, **03 Assets & QR**, **04 Operations**, **05 Administration**, **06 Reports & Profile**. Convert color/type/spacing values above into variables and text styles. Build reusable components for app shell, nav item, button, field, KPI card, status badge, data table, filter bar, confirmation dialog and empty state. Use the screen inventory as frame names. The HTML prototype can be opened locally as a side-by-side reference; rebuild the frames with native Figma layers/components for editability.
+
+The import package supplies standalone 1440 × 1000 SVG references for login, Admin/Department Head/Staff dashboards, asset list/create/details, QR labels/scanner, allotments, transfers, history and reports. These were prepared as design references and differ from the finished live frontend as summarized above. Follow its README to import and verify them; replace the illustrative QR matrices with real generated codes before using label artwork operationally.

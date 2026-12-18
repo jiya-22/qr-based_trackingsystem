@@ -33,7 +33,7 @@ assetsRouter.get('/qr-labels', async (req, res, next) => {
     const labels = await Promise.all(assets.map(async asset => {
       const url = `${publicBase()}/scan/${asset.assetCode}`;
       if (asset.qrCodeRef !== url) await prisma.asset.update({ where: { id: asset.id }, data: { qrCodeRef: url } });
-      return { assetCode: asset.assetCode, name: asset.name, url, image: await QRCode.toDataURL(url, { width: 320, margin: 2 }) };
+      return { id: asset.id, assetCode: asset.assetCode, name: asset.name, url, image: await QRCode.toDataURL(url, { width: 320, margin: 2 }) };
     }));
     res.json({ labels });
   } catch (error) { next(error); }

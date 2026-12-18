@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title desc">
+  <title id="title">4ARKS foundations &amp; components</title>
+  <desc id="desc">Design tokens, typography, spacing and reusable control references for the 4ARKS visual language.</desc>
+  <g id="screen-artwork">
+  <rect x="0" y="0" width="1440" height="1000" rx="0" fill="#F5F7FA" stroke="none" stroke-width="1"/>
+  <rect x="0" y="0" width="1440" height="108" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <path d="M0 108H1440" stroke="#E4E9F0" stroke-width="1"/>
+  <rect x="48" y="34" width="40" height="40" rx="11" fill="#1D3557" stroke="none" stroke-width="1"/>
+  <text x="68" y="60" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="700" fill="#FFFFFF" text-anchor="middle">4A</text>
+  <text x="102" y="54" font-family="Inter, Arial, sans-serif" font-size="25px" font-weight="650" fill="#101D35" text-anchor="start">4ARKS design foundations</text>
+  <text x="102" y="78" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="400" fill="#697586" text-anchor="start">Color variables, type styles, spacing and reusable control references for the asset tracking workspace.</text>
+  <rect x="48" y="132" width="652" height="352" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="68" y="161" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="600" fill="#101D35" text-anchor="start">01 / Color variables</text>
+  <text x="68" y="181" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#697586" text-anchor="start">Tokens are referenced by name in Figma variables</text>
+  <rect x="68" y="200" width="188" height="42" rx="8" fill="#101D35" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="68" y="260" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Navy 950</text>
+  <text x="256" y="260" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#101D35</text>
+  <rect x="273" y="200" width="188" height="42" rx="8" fill="#1D3557" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="273" y="260" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Navy 800</text>
+  <text x="461" y="260" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#1D3557</text>
+  <rect x="478" y="200" width="188" height="42" rx="8" fill="#2563EB" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="478" y="260" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Blue 600</text>
+  <text x="666" y="260" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#2563EB</text>
+  <rect x="68" y="290" width="188" height="42" rx="8" fill="#EFF6FF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="68" y="350" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Blue 50</text>
+  <text x="256" y="350" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#EFF6FF</text>
+  <rect x="273" y="290" width="188" height="42" rx="8" fill="#F5F7FA" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="273" y="350" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Canvas</text>
+  <text x="461" y="350" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#F5F7FA</text>
+  <rect x="478" y="290" width="188" height="42" rx="8" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="478" y="350" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Surface</text>
+  <text x="666" y="350" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#FFFFFF</text>
+  <rect x="68" y="380" width="188" height="42" rx="8" fill="#E4E9F0" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="68" y="440" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Border</text>
+  <text x="256" y="440" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#E4E9F0</text>
+  <rect x="273" y="380" width="188" height="42" rx="8" fill="#172033" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="273" y="440" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Text</text>
+  <text x="461" y="440" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#172033</text>
+  <rect x="478" y="380" width="188" height="42" rx="8" fill="#697586" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="478" y="440" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#101D35" text-anchor="start">Muted</text>
+  <text x="666" y="440" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">#697586</text>
+  <text x="68" y="464" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">Status: In use #16825D · Under repair #B7791F · Retired #697586 · Danger #C2414B</text>
+  <rect x="48" y="500" width="652" height="258" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="68" y="529" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="600" fill="#101D35" text-anchor="start">02 / Typography</text>
+  <text x="68" y="549" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#697586" text-anchor="start">Inter · tabular numerals for dates and quantities</text>
+  <text x="68" y="584" font-family="Inter, Arial, sans-serif" font-size="24px" font-weight="650" fill="#101D35" text-anchor="start">Asset overview</text>
+  <text x="680" y="584" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">Page title 24/32 · 650</text>
+  <text x="68" y="618" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#101D35" text-anchor="start">Assets by department</text>
+  <text x="680" y="618" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">Section 16/24 · 600</text>
+  <text x="68" y="652" font-family="Inter, Arial, sans-serif" font-size="14px" font-weight="400" fill="#172033" text-anchor="start">Manage and track institutional assets.</text>
+  <text x="680" y="652" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">Body 14/20 · 400</text>
+  <text x="68" y="686" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="400" fill="#697586" text-anchor="start">COMP-PC-014 · Updated 18 Dec 2026</text>
+  <text x="680" y="686" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">Meta 12/16 · 400</text>
+  <text x="68" y="720" font-family="Inter, Arial, sans-serif" font-size="26px" font-weight="650" fill="#101D35" text-anchor="start">1,284</text>
+  <text x="680" y="720" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">KPI 28/36 · 650</text>
+  <rect x="48" y="774" width="652" height="180" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="68" y="803" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="600" fill="#101D35" text-anchor="start">03 / Spacing, radius &amp; elevation</text>
+  <text x="68" y="838" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#697586" text-anchor="start">8 px base scale</text>
+  <rect x="68" y="860" width="8" height="8" rx="3" fill="#EFF6FF" stroke="#BBD4FF" stroke-width="1"/>
+  <text x="72.0" y="884" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#697586" text-anchor="middle">8</text>
+  <rect x="94" y="856" width="12" height="12" rx="3" fill="#EFF6FF" stroke="#BBD4FF" stroke-width="1"/>
+  <text x="100.0" y="884" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#697586" text-anchor="middle">12</text>
+  <rect x="124" y="852" width="16" height="16" rx="3" fill="#EFF6FF" stroke="#BBD4FF" stroke-width="1"/>
+  <text x="132.0" y="884" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#697586" text-anchor="middle">16</text>
+  <rect x="158" y="844" width="24" height="24" rx="3" fill="#EFF6FF" stroke="#BBD4FF" stroke-width="1"/>
+  <text x="170.0" y="884" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#697586" text-anchor="middle">24</text>
+  <rect x="200" y="836" width="32" height="32" rx="3" fill="#EFF6FF" stroke="#BBD4FF" stroke-width="1"/>
+  <text x="216.0" y="884" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#697586" text-anchor="middle">32</text>
+  <text x="368" y="838" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#697586" text-anchor="start">Radius samples</text>
+  <rect x="368" y="845" width="84" height="38" rx="8" fill="#FFFFFF" stroke="#C9D2DF" stroke-width="1"/>
+  <text x="410" y="868" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#697586" text-anchor="middle">Control · 8</text>
+  <rect x="468" y="845" width="84" height="38" rx="12" fill="#FFFFFF" stroke="#C9D2DF" stroke-width="1"/>
+  <text x="510" y="868" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#697586" text-anchor="middle">Card · 12</text>
+  <rect x="568" y="845" width="84" height="38" rx="20" fill="#FFFFFF" stroke="#C9D2DF" stroke-width="1"/>
+  <text x="610" y="868" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#697586" text-anchor="middle">Pill · 999</text>
+  <text x="68" y="918" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">1 px border · restraint shadow 0 2px 8px rgba(16,29,53,.05) · 8 px spacing between related controls</text>
+  <rect x="724" y="132" width="668" height="336" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="744" y="161" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="600" fill="#101D35" text-anchor="start">04 / Actions &amp; form controls</text>
+  <text x="744" y="181" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#697586" text-anchor="start">Consistent heights, clear labels and visible focus</text>
+  <text x="748" y="206" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".7">BUTTONS</text>
+  <rect x="748" y="218" width="120" height="40" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+  <text x="808.0" y="242.0" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="600" fill="#FFFFFF" text-anchor="middle">Save asset</text>
+  <rect x="880" y="218" width="86" height="40" rx="8" fill="#FFFFFF" stroke="#C9D2DF" stroke-width="1"/>
+  <text x="923.0" y="242.0" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="600" fill="#172033" text-anchor="middle">Cancel</text>
+  <rect x="978" y="218" width="92" height="40" rx="8" fill="#FDECEE" stroke="#F2C4C9" stroke-width="1"/>
+  <text x="1024.0" y="242.0" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="600" fill="#C2414B" text-anchor="middle">Delete</text>
+  <text x="1086" y="243" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">Primary · secondary · danger</text>
+  <text x="748" y="290" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".7">DEFAULT FIELD</text>
+  <text x="980" y="290" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".7">FOCUSED FIELD</text>
+  <text x="748" y="302" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="550" fill="#172033" text-anchor="start">Department *</text>
+  <text x="980" y="302" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="550" fill="#172033" text-anchor="start">Asset name *</text>
+  <rect x="748" y="311" width="212" height="40" rx="7" fill="#FFFFFF" stroke="#D8DEE8" stroke-width="1"/>
+  <text x="762" y="336" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#172033" text-anchor="start">Department of Computing</text>
+  <rect x="980" y="311" width="212" height="40" rx="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <text x="994" y="336" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#172033" text-anchor="start">Staff laptop</text>
+  <text x="1204" y="336" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#2563EB" text-anchor="start">Focus ring</text>
+  <text x="748" y="382" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".7">ERROR FIELD</text>
+  <text x="980" y="382" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".7">HELPER TEXT</text>
+  <text x="748" y="394" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="550" fill="#172033" text-anchor="start">Category *</text>
+  <text x="980" y="394" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="550" fill="#172033" text-anchor="start">Purchase date</text>
+  <rect x="748" y="403" width="212" height="40" rx="7" fill="#FFFFFF" stroke="#C2414B" stroke-width="1"/>
+  <text x="762" y="428" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#697586" text-anchor="start">Select a category</text>
+  <text x="748" y="458" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="500" fill="#C2414B" text-anchor="start">Category is required.</text>
+  <rect x="980" y="403" width="212" height="40" rx="7" fill="#FFFFFF" stroke="#D8DEE8" stroke-width="1"/>
+  <text x="994" y="428" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#172033" text-anchor="start">2026-12-18</text>
+  <text x="980" y="458" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">ISO date format · YYYY-MM-DD</text>
+  <rect x="724" y="484" width="668" height="470" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="744" y="513" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="600" fill="#101D35" text-anchor="start">05 / Badges, feedback &amp; states</text>
+  <text x="744" y="533" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#697586" text-anchor="start">Keep status legible without relying on color alone</text>
+  <text x="748" y="558" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".7">STATUS BADGES</text>
+  <rect x="748" y="568" width="64" height="23" rx="12" fill="#E9F6F0" stroke="none" stroke-width="1"/>
+  <text x="780.0" y="583" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#16825D" text-anchor="middle">In use</text>
+  <rect x="824" y="568" width="64.2" height="23" rx="12" fill="#EFF6FF" stroke="none" stroke-width="1"/>
+  <text x="856.1" y="583" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#1D3557" text-anchor="middle">In store</text>
+  <rect x="900" y="568" width="89.80000000000001" height="23" rx="12" fill="#FFF4E5" stroke="none" stroke-width="1"/>
+  <text x="944.9" y="583" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#B7791F" text-anchor="middle">Under repair</text>
+  <rect x="996" y="568" width="64" height="23" rx="12" fill="#F0F2F5" stroke="none" stroke-width="1"/>
+  <text x="1028.0" y="583" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#697586" text-anchor="middle">Retired</text>
+  <rect x="748" y="612" width="202" height="105" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="773" cy="639" r="4" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="786" y="643" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="500" fill="#697586" text-anchor="start">Total assets</text>
+  <text x="768" y="682" font-family="Inter, Arial, sans-serif" font-size="28px" font-weight="650" fill="#101D35" text-anchor="start">1,284</text>
+  <text x="768" y="703" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#16825D" text-anchor="start">↑ 8.2%  vs last month</text>
+  <rect x="968" y="612" width="400" height="105" rx="12" fill="#FAFBFD" stroke="#D8DEE8" stroke-width="1"/>
+  <text x="1168" y="650" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="600" fill="#101D35" text-anchor="middle">No assets found</text>
+  <text x="1168" y="670" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#697586" text-anchor="middle">Try changing filters or add a new asset.</text>
+  <text x="1168" y="696" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#2563EB" text-anchor="middle">Clear filters</text>
+  <rect x="748" y="737" width="292" height="150" rx="12" fill="#FFFFFF" stroke="#C9D2DF" stroke-width="1"/>
+  <text x="766" y="766" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="600" fill="#101D35" text-anchor="start">Return asset to store?</text>
+  <text x="766" y="788" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#697586" text-anchor="start">This closes the active allotment and records a</text>
+  <text x="766" y="803" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#697586" text-anchor="start">return. The history entry cannot be removed.</text>
+  <rect x="856" y="843" width="78" height="32" rx="8" fill="#FFFFFF" stroke="#C9D2DF" stroke-width="1"/>
+  <text x="895.0" y="863.0" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#172033" text-anchor="middle">Cancel</text>
+  <rect x="940" y="843" width="90" height="32" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+  <text x="985.0" y="863.0" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#FFFFFF" text-anchor="middle">Return</text>
+  <rect x="1058" y="737" width="310" height="38" rx="8" fill="#E9F6F0" stroke="none" stroke-width="1"/>
+  <text x="1070" y="761" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#16825D" text-anchor="start">✓  Asset allotted successfully.</text>
+  <rect x="1058" y="785" width="310" height="38" rx="8" fill="#FDECEE" stroke="none" stroke-width="1"/>
+  <text x="1070" y="809" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#C2414B" text-anchor="start">!  Could not verify this asset. Try again.</text>
+  <text x="1058" y="846" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".7">Load states</text>
+  <rect x="1058" y="858" width="94" height="8" rx="4" fill="#E8EDF4" stroke="none" stroke-width="1"/>
+  <rect x="1161" y="858" width="94" height="8" rx="4" fill="#E8EDF4" stroke="none" stroke-width="1"/>
+  <rect x="1264" y="858" width="94" height="8" rx="4" fill="#E8EDF4" stroke="none" stroke-width="1"/>
+  <text x="1058" y="886" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">Show loading, empty, error and permission-denied states close to the action.</text>
+  </g>
+</svg>

@@ -1,11 +1,11 @@
-import { dirname, resolve } from 'node:path';
-import { fileURLToPath } from 'node:url';
 import type { NextConfig } from 'next';
 
-const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const apiOrigin = (process.env.API_ORIGIN ?? 'http://localhost:4000').replace(/\/$/, '');
 
 const nextConfig: NextConfig = {
-  outputFileTracingRoot: projectRoot,
+  async rewrites() {
+    return [{ source: '/api/:path*', destination: `${apiOrigin}/api/:path*` }];
+  },
 };
 
 export default nextConfig;

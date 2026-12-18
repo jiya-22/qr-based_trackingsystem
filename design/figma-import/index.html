@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4ARKS · SVG design references</title>
+<style>
+  :root{--navy:#101d35;--primary:#1d3557;--blue:#2563eb;--canvas:#f5f7fa;--border:#e4e9f0;--text:#172033;--muted:#697586}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--canvas);color:var(--text);font:15px/1.5 Inter,Arial,system-ui,sans-serif}
+  header{background:#fff;border-bottom:1px solid var(--border);padding:28px 40px}
+  header .brand{display:flex;gap:12px;align-items:center;font-weight:700;color:var(--navy);font-size:20px}
+  header .mark{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:var(--primary);color:#fff;font-size:14px}
+  header p{max-width:880px;margin:12px 0 0;color:var(--muted)}
+  .note{margin:16px 0 0;padding:12px 16px;background:#fff7e8;border:1px solid #f0d9a8;border-radius:10px;color:#7a5616;font-size:13px;max-width:880px}
+  main{padding:32px 40px 64px;max-width:1600px;margin:0 auto}
+  h2{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:34px 0 14px}
+  h2:first-child{margin-top:0}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
+  .shot{background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(16,29,53,.05);display:flex;flex-direction:column}
+  .shot img{display:block;width:100%;height:auto;aspect-ratio:1440/1000;background:var(--canvas);border-bottom:1px solid var(--border)}
+  .shot .cap{padding:14px 16px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+  .shot strong{font-size:14px;color:var(--navy)}
+  .shot a{font-size:12px;color:var(--blue);text-decoration:none;white-space:nowrap}
+  .shot small{display:block;color:var(--muted);font-size:12px;margin-top:2px}
+  footer{padding:24px 40px 48px;color:var(--muted);font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark">4A</span>4ARKS Asset Tracking · design references</div>
+  <p>Standalone 1440 × 1000 SVG artboards prepared for manual Figma import. These are design references — not a Figma file, not screenshots of live routes, and not a connected dashboard.</p>
+  <div class="note"><strong>Not for operational use:</strong> the QR patterns on the label and scanner screens are deliberately illustrative placeholders and are <strong>not scannable</strong>. Print real labels from the application’s QR labels page.</div>
+</header>
+<main>
+  <h2>Foundations</h2>
+  <div class="grid">
+    <article class="shot"><a href="00-foundations.svg"><img src="00-foundations.svg" alt="Design foundations: colors, typography, spacing, controls and states" loading="lazy"></a><div class="cap"><div><strong>Foundations &amp; components</strong><small>Tokens · type · spacing · controls · states</small></div><a href="00-foundations.svg">Open SVG ↗</a></div></article>
+  </div>
+  <h2>Authentication</h2>
+  <div class="grid">
+    <article class="shot"><a href="01-login.svg"><img src="01-login.svg" alt="Login screen with demo account shortcuts" loading="lazy"></a><div class="cap"><div><strong>Login</strong><small>Demo shortcuts · email and password</small></div><a href="01-login.svg">Open SVG ↗</a></div></article>
+  </div>
+  <h2>Dashboards · role-specific views</h2>
+  <div class="grid">
+    <article class="shot"><a href="02-admin-dashboard.svg"><img src="02-admin-dashboard.svg" alt="Admin dashboard with institution-wide totals" loading="lazy"></a><div class="cap"><div><strong>Admin dashboard</strong><small>Institution-wide KPIs and activity</small></div><a href="02-admin-dashboard.svg">Open SVG ↗</a></div></article>
+    <article class="shot"><a href="03-department-head-dashboard.svg"><img src="03-department-head-dashboard.svg" alt="Department Head dashboard scoped to one department" loading="lazy"></a><div class="cap"><div><strong>Department Head dashboard</strong><small>Department-scoped inventory and activity</small></div><a href="03-department-head-dashboard.svg">Open SVG ↗</a></div></article>
+    <article class="shot"><a href="04-staff-dashboard.svg"><img src="04-staff-dashboard.svg" alt="Staff dashboard showing allotted assets" loading="lazy"></a><div class="cap"><div><strong>Staff dashboard</strong><small>My allotted assets and recent history</small></div><a href="04-staff-dashboard.svg">Open SVG ↗</a></div></article>
+  </div>
+  <h2>Assets &amp; QR</h2>
+  <div class="grid">
+    <article class="shot"><a href="05-asset-list.svg"><img src="05-asset-list.svg" alt="Asset list with filters and status labels" loading="lazy"></a><div class="cap"><div><strong>Asset list</strong><small>Search · filters · status · pagination</small></div><a href="05-asset-list.svg">Open SVG ↗</a></div></article>
+    <article class="shot"><a href="06-asset-create.svg"><img src="06-asset-create.svg" alt="Add asset form" loading="lazy"></a><div class="cap"><div><strong>Add asset</strong><small>Grouped form · QR preview · sticky actions</small></div><a href="06-asset-create.svg">Open SVG ↗</a></div></article>
+    <article class="shot"><a href="07-asset-details.svg"><img src="07-asset-details.svg" alt="Asset details with QR code and recent history" loading="lazy"></a><div class="cap"><div><strong>Asset details</strong><small>Facts · QR · recent history</small></div><a href="07-asset-details.svg">Open SVG ↗</a></div></article>
+    <article class="shot"><a href="08-qr-labels.svg"><img src="08-qr-labels.svg" alt="Printable QR asset label sheet preview" loading="lazy"></a><div class="cap"><div><strong>QR labels</strong><small>Printable label sheet preview</small></div><a href="08-qr-labels.svg">Open SVG ↗</a></div></article>
+    <article class="shot"><a href="09-qr-scanner.svg"><img src="09-qr-scanner.svg" alt="QR scanner with camera area and manual lookup" loading="lazy"></a><div class="cap"><div><strong>QR scanner</strong><small>Camera permission state · manual fallback</small></div><a href="09-qr-scanner.svg">Open SVG ↗</a></div></article>
+  </div>
+  <h2>Operations</h2>
+  <div class="grid">
+    <article class="shot"><a href="10-allotments.svg"><img src="10-allotments.svg" alt="Allotment page for assign, transfer and return" loading="lazy"></a><div class="cap"><div><strong>Allotment &amp; transfer</strong><small>Assign · transfer · return · history</small></div><a href="10-allotments.svg">Open SVG ↗</a></div></article>
+    <article class="shot"><a href="11-asset-transfer.svg"><img src="11-asset-transfer.svg" alt="Asset transfer form with review state" loading="lazy"></a><div class="cap"><div><strong>Transfer asset</strong><small>Current custody · destination · review</small></div><a href="11-asset-transfer.svg">Open SVG ↗</a></div></article>
+    <article class="shot"><a href="12-asset-history.svg"><img src="12-asset-history.svg" alt="Asset history timeline with actor and timestamp" loading="lazy"></a><div class="cap"><div><strong>Asset history</strong><small>Append-only timeline · before and after</small></div><a href="12-asset-history.svg">Open SVG ↗</a></div></article>
+  </div>
+  <h2>Reports</h2>
+  <div class="grid">
+    <article class="shot"><a href="13-reports.svg"><img src="13-reports.svg" alt="Reports and analytics with status breakdown and export" loading="lazy"></a><div class="cap"><div><strong>Reports &amp; analytics</strong><small>Scoped totals · status breakdown · CSV export</small></div><a href="13-reports.svg">Open SVG ↗</a></div></article>
+  </div>
+</main>
+<footer>4ARKS Asset Tracking · SVG handoff references · See README.md for manual Figma setup steps.</footer>
+</body>
+</html>

@@ -3,44 +3,54 @@
 import { FormEvent, useState } from 'react';
 import Link from 'next/link';
 import { LockKeyhole } from 'lucide-react';
+import { apiJson, apiRequest, type SessionUser } from '@/lib/api';
 
-const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:4000/api';
+type DemoAccount = { label: string; role: string; email: string };
+const demoLabels = ['Admin', 'Department Head', 'Staff'];
+
 export default function LoginPage() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [demoError, setDemoError] = useState('');
+  const [demoBusy, setDemoBusy] = useState(false);
 
   async function chooseDemo(label: string) {
     setDemoError('');
+    setDemoBusy(true);
     try {
-      const response = await fetch(`${apiUrl}/auth/demo-accounts`, { cache: 'no-store' });
-      if (!response.ok) throw new Error('Demo accounts are currently unavailable.');
-      const data = await response.json();
-      const account = data.accounts.find((item: { label: string }) => item.label === label);
+      const data = await apiRequest<{ accounts: DemoAccount[] }>('/auth/demo-accounts');
+      const account = data.accounts.find(item => item.label === label);
       if (!account) throw new Error('Demo account is not configured.');
       setEmail(account.email);
       setPassword('');
+      setError('');
     } catch (reason) {
       setDemoError(reason instanceof Error ? reason.message : 'Unable to load demo account.');
+    } finally {
+      setDemoBusy(false);
     }
   }
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     setError('');
+    if (!email.trim() || !password) {
+      setError('Enter your email and password.');
+      return;
+    }
     setBusy(true);
     try {
-      const response = await fetch(`${apiUrl}/auth/login`, {
-        method: 'POST', credentials: 'include', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ email, password }),
-      });
-      if (!response.ok) throw new Error(response.status === 401 ? 'Email or password is incorrect.' : 'Login is unavailable. Please try again.');
-      window.location.assign('/');
+      await apiJson<{ user: SessionUser }>('/auth/login', { email: email.trim(), password });
+      const next = new URLSearchParams(window.location.search).get('next');
+      const destination = next && next.startsWith('/') && !next.startsWith('//') && !next.startsWith('/login') ? next : '/';
+      window.location.assign(destination);
     } catch (reason) {
       setError(reason instanceof Error ? reason.message : 'Unable to connect to the login service.');
-    } finally { setBusy(false); }
+    } finally {
+      setBusy(false);
+    }
   }
 
   return (
@@ -57,14 +67,15 @@ export default function LoginPage() {
             <h2 className="text-sm font-semibold text-[#172033]">Try Demo Account</h2>
             <p className="mt-1 text-xs text-[#697586]">Evaluation use only. Choose an account, enter its password, then press Login.</p>
             <div className="mt-3 grid grid-cols-3 gap-2">
-              {['Admin', 'Department Head', 'Staff'].map(label => <button key={label} type="button" onClick={() => void chooseDemo(label)} className="rounded-lg border border-[#d8dee8] bg-white px-2 py-2 text-xs font-medium hover:border-blue-400">{label}</button>)}
+              {demoLabels.map(label => <button key={label} type="button" disabled={demoBusy || busy} onClick={() => void chooseDemo(label)} className="rounded-lg border border-[#d8dee8] bg-white px-2 py-2 text-xs font-medium hover:border-blue-400 disabled:opacity-60">{label}</button>)}
             </div>
+            {demoBusy && <p role="status" className="mt-2 text-xs text-slate-600">Loading demo account…</p>}
             {demoError && <p role="alert" className="mt-2 text-xs text-red-700">{demoError}</p>}
           </div>
-          <form onSubmit={submit} className="mt-6 space-y-4">
-            <label className="block text-sm font-medium">Email<input required type="email" autoComplete="username" value={email} onChange={e => setEmail(e.target.value)} className="mt-1.5 w-full rounded-lg border border-[#d8dee8] px-3 py-2.5 outline-none focus:border-blue-500" /></label>
+          <form onSubmit={submit} className="mt-6 space-y-4" noValidate>
+            <label className="block text-sm font-medium">Email<input required type="email" autoComplete="username" value={email} onChange={e => setEmail(e.target.value)} className="mt-1.5 w-full rounded-lg border border-[#d8dee8] px-3 py-2.5 outline-none focus:border-blue-500" placeholder="name@example.com" /></label>
             <label className="block text-sm font-medium">Password<input required type="password" autoComplete="current-password" value={password} onChange={e => setPassword(e.target.value)} className="mt-1.5 w-full rounded-lg border border-[#d8dee8] px-3 py-2.5 outline-none focus:border-blue-500" /></label>
-            {error && <p role="alert" className="text-sm text-red-700">{error}</p>}
+            {error && <p role="alert" className="rounded-lg border border-red-100 bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>}
             <button disabled={busy} className="w-full rounded-lg bg-[#1d3557] px-4 py-2.5 font-medium text-white hover:bg-[#284a75] disabled:opacity-60">{busy ? 'Signing in…' : 'Login'}</button>
           </form>
         </section>

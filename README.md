@@ -1,11 +1,11 @@
 # 4ARKS Asset Tracking System
 
-Starter monorepo for the 4ARKS asset tracking application. It includes a Next.js App Router frontend, an Express/TypeScript API, PostgreSQL/Prisma configuration and a working health check. Authentication and business features are intentionally out of scope.
+4ARKS is a QR-based asset tracking system built as an npm-workspaces monorepo. It includes a Next.js App Router frontend, an Express/TypeScript API, PostgreSQL/Prisma migrations and seed data, role-based sessions (Admin, Department Head, Staff), scoped asset inventory, QR labels and public lookup, serialized allotment/transfer/return workflows with append-only custody history, and role-scoped reports with CSV export.
 
 ## Requirements
 
 - Node.js 20.9+ (Node.js 22 LTS recommended) and npm
-- PostgreSQL 14+ for database operations; the frontend/API health check can run without PostgreSQL
+- PostgreSQL 14+ for the backend and database-backed application features
 
 ## Windows PowerShell setup
 
@@ -40,7 +40,8 @@ npm run dev:backend
 npm run lint
 npm run build
 npm run db:generate
-npm run db:push
+npm run db:migrate
+npm run db:seed
 ```
 
 `db:generate` needs the Prisma environment variables. Use migrations (`db:deploy` for the existing production branch), not `db:push`, to update the database.
@@ -71,13 +72,13 @@ PostgreSQL is **not confirmed installed locally**: `psql`, `postgres`, and `pg_c
 
 ## Architecture and dependencies
 
-- `frontend/`: Next.js App Router and React for the UI; TypeScript for types; Tailwind CSS v4 for styling; Lucide React for icons. `components.json` prepares shadcn/ui conventions, and Radix Slot, CVA, clsx and tailwind-merge are the small building blocks used by shadcn-style components. No generated shadcn components are added yet.
-- `backend/`: Express 5 API with TypeScript; `cors` allows the configured frontend origin; `dotenv` loads local environment configuration. Feature routers belong in `src/modules/`.
-- `backend/prisma/`: Prisma schema and PostgreSQL provider. `@prisma/client` is the typed database client; no connection is attempted by the health route.
+- `frontend/`: Next.js 15 App Router, React 19, TypeScript, Tailwind CSS v4, Lucide React icons and html5-qrcode for camera scanning. The authenticated workspace uses a top navigation shell; QR label pages include print styles. Radix Slot, CVA, clsx and tailwind-merge are available as shadcn-style building blocks.
+- `backend/`: Express 5 API with TypeScript, Zod validation, cookie-parser, CORS for the configured frontend origin, bcrypt password checks, JWT sessions and backend QR PNG generation. Feature routers live in `src/modules/` (`health`, `auth`, `assets`, `allotments`, `reports`).
+- `backend/prisma/`: Prisma schema, SQL migrations and repeatable seed. PostgreSQL stores users, departments, assets, allotments, immutable asset history and auth sessions; see `docs/architecture.md` for models and invariants.
 - Root: npm workspaces, `concurrently` to run both development servers, and Prettier for formatting. ESLint is configured per app.
-- `docs/architecture.md`: module boundaries and communication overview. Existing `design/README.md` documents the supplied product visual direction and is preserved.
+- `docs/architecture.md`: module boundaries, routes, roles, data invariants, QR flow and reporting. `docs/WALKTHROUGH_SCRIPT.md` is the 5–8 minute live-app walkthrough script. `design/` holds standalone visual references and the manual Figma-import package; no Figma file or integration exists.
 
-The homepage makes a server-side request to `NEXT_PUBLIC_API_URL` and displays API status. Configure `FRONTEND_URL` for Express CORS. Defaults support local development on ports 3000 and 4000.
+Run both apps with `npm run dev` and open the frontend at `http://localhost:3000`. Configure `FRONTEND_URL` for Express CORS, `NEXT_PUBLIC_API_URL` for the browser API base, and `PUBLIC_APP_URL` for QR label links. Defaults support local development on ports 3000 and 4000.
 # Database and authentication setup
 
 The backend uses PostgreSQL via Prisma. Copy `.env.example` to `backend/.env`, set the pooled `DATABASE_URL` and direct `DIRECT_URL`, and replace `JWT_SECRET` with a randomly generated secret of at least 32 characters. Then run:
@@ -92,7 +93,7 @@ The backend establishes a PostgreSQL connection during startup and exits with an
 
 The Prisma graph links users and assets to departments, allotments to assets/departments/optional staff, and audit history to the asset, acting user, and optional old/new departments and staff. Restrictive foreign keys preserve referenced records. PostgreSQL adds a partial unique index so an asset may only have one allotment whose `returnedAt` is null, and a trigger makes `AssetHistory` append-only. Asset codes and department codes are unique.
 
-Authentication endpoints are `POST /api/auth/login`, `POST /api/auth/logout`, and `GET /api/auth/me`. Login validates credentials, stores a bcrypt password hash comparison, creates a server-side session, and returns identity data while placing a short-lived JWT in an HttpOnly, SameSite=Strict cookie (Secure in production). The middleware verifies signature, issuer, audience, expiry, and active session on protected requests. Logout revokes the session and clears the cookie. `authenticate`, `authorize`, and `requireSelfOrDepartmentScope` are available to protect future routes; authorization must be enforced server-side. No asset-management API is included.
+Authentication endpoints are `POST /api/auth/login`, `POST /api/auth/logout`, `GET /api/auth/me`, and the public `GET /api/auth/demo-accounts` (account labels, roles and emails only). Login compares the password with its bcrypt hash, creates a server-side `AuthSession`, and places a short-lived HS256 JWT in the `4arks_session` HttpOnly, SameSite=Strict cookie (`Secure` in production; path `/api`). Middleware verifies signature, issuer, audience, expiry, and active session on protected requests. Logout revokes the session and clears the cookie. Asset, allotment and report routes enforce role and department scope server-side: Admin organization-wide, Department Head own department, Staff only currently allotted assets. See `docs/architecture.md` for the full route and permission map.
 
 New accounts should be provisioned by a trusted administrative process and store `bcrypt.hash(password, 12)` in `passwordHash`; public registration is intentionally not exposed.
 

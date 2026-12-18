@@ -9,7 +9,7 @@ import { authenticate } from './auth.middleware.js';
 
 export const authRouter = Router();
 const loginSchema = z.object({ email: z.string().email().max(254).transform(v => v.trim().toLowerCase()), password: z.string().min(1).max(128) }).strict();
-const cookieOptions = { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'strict' as const, path: '/api/auth' };
+const cookieOptions = { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'strict' as const, path: '/api' };
 
 function jwtSecret() {
   const secret = process.env.JWT_SECRET;

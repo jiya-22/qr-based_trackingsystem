@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Admin dashboard</title>
+  <desc id="desc">Illustrative all-institution dashboard with sample data; not a live application screenshot.</desc>
+  <g id="screen-artwork">
+  <rect x="0" y="0" width="1440" height="1000" rx="0" fill="#F5F7FA" stroke="none" stroke-width="1"/>
+  <g id="app-shell-sidebar">
+  <rect x="0" y="0" width="240" height="1000" rx="0" fill="#101D35" stroke="none" stroke-width="1"/>
+  <rect x="22" y="22" width="36" height="36" rx="10" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <text x="40" y="46" font-family="Inter, Arial, sans-serif" font-size="14px" font-weight="700" fill="#1D3557" text-anchor="middle">4A</text>
+  <text x="70" y="39" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="650" fill="#FFFFFF" text-anchor="start">4ARKS FS-D</text>
+  <text x="70" y="55" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#A8B5C8" text-anchor="start">Asset tracking</text>
+  <text x="24" y="93" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#8D9BB0" text-anchor="start" letter-spacing="1.3">WORKSPACE</text>
+  <rect x="12" y="108" width="216" height="36" rx="8" fill="#FFFFFF1A" stroke="none" stroke-width="1"/>
+  <text x="29" y="132" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#FFFFFF" text-anchor="start">◫</text>
+  <text x="58" y="131" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="550" fill="#FFFFFF" text-anchor="start">Overview</text>
+  <text x="29" y="174" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#BFCBDC" text-anchor="start">▦</text>
+  <text x="58" y="173" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#C6D0DF" text-anchor="start">Assets</text>
+  <text x="29" y="216" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#BFCBDC" text-anchor="start">▧</text>
+  <text x="58" y="215" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#C6D0DF" text-anchor="start">QR labels</text>
+  <text x="29" y="258" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#BFCBDC" text-anchor="start">⇄</text>
+  <text x="58" y="257" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#C6D0DF" text-anchor="start">Allotments</text>
+  <text x="29" y="300" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#BFCBDC" text-anchor="start">⇢</text>
+  <text x="58" y="299" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#C6D0DF" text-anchor="start">Transfers</text>
+  <text x="29" y="342" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#BFCBDC" text-anchor="start">◷</text>
+  <text x="58" y="341" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#C6D0DF" text-anchor="start">History</text>
+  <text x="29" y="384" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#BFCBDC" text-anchor="start">⌂</text>
+  <text x="58" y="383" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#C6D0DF" text-anchor="start">Departments</text>
+  <text x="29" y="426" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#BFCBDC" text-anchor="start">♙</text>
+  <text x="58" y="425" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#C6D0DF" text-anchor="start">Users</text>
+  <text x="29" y="468" font-family="Inter, Arial, sans-serif" font-size="16px" font-weight="600" fill="#BFCBDC" text-anchor="start">▤</text>
+  <text x="58" y="467" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#C6D0DF" text-anchor="start">Reports</text>
+  <path d="M18 914H222" stroke="#FFFFFF26" stroke-width="1"/>
+  <circle cx="39" cy="948" r="16" fill="#DBEAFE" stroke="none" stroke-width="1"/>
+  <text x="39" y="952" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="700" fill="#1D3557" text-anchor="middle">JL</text>
+  <text x="65" y="945" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="600" fill="#FFFFFF" text-anchor="start">Jordan Lee</text>
+  <text x="65" y="962" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#A8B5C8" text-anchor="start">System administrator</text>
+  </g>
+  <g id="app-shell-topbar">
+  <rect x="240" y="0" width="1200" height="68" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+  <path d="M240 67H1440" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="274" y="41" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="400" fill="#697586" text-anchor="start">Workspace</text>
+  <text x="343" y="41" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="400" fill="#B0B9C6" text-anchor="start">/</text>
+  <text x="360" y="41" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="600" fill="#172033" text-anchor="start">Overview</text>
+  <rect x="1082" y="17" width="184" height="34" rx="8" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="1098" y="39" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="400" fill="#697586" text-anchor="start">⌕  Search</text>
+  <circle cx="1305" cy="34" r="16" fill="#F5F7FA" stroke="none" stroke-width="1"/>
+  <text x="1305" y="39" font-family="Inter, Arial, sans-serif" font-size="14px" font-weight="600" fill="#697586" text-anchor="middle">♧</text>
+  <circle cx="1361" cy="34" r="17" fill="#DBEAFE" stroke="none" stroke-width="1"/>
+  <text x="1361" y="38" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="700" fill="#1D3557" text-anchor="middle">JL</text>
+  </g>
+  <text x="274" y="119" font-family="Inter, Arial, sans-serif" font-size="25px" font-weight="650" fill="#101D35" text-anchor="start">Good morning, Jordan</text>
+  <text x="274" y="147" font-family="Inter, Arial, sans-serif" font-size="13px" font-weight="400" fill="#697586" text-anchor="start">A clear view of your institution&#x27;s assets and recent activity.</text>
+  <rect x="1266" y="100" width="138" height="40" rx="8" fill="#1D3557" stroke="none" stroke-width="1"/>
+  <text x="1335.0" y="124.0" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="600" fill="#FFFFFF" text-anchor="middle">＋ Add asset</text>
+  <rect x="272" y="174" width="213" height="105" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="297" cy="201" r="4" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="310" y="205" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="500" fill="#697586" text-anchor="start">Total assets</text>
+  <text x="292" y="244" font-family="Inter, Arial, sans-serif" font-size="28px" font-weight="650" fill="#101D35" text-anchor="start">1,284</text>
+  <text x="292" y="265" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#16825D" text-anchor="start">↑ 8.2%  vs last month</text>
+  <rect x="501" y="174" width="213" height="105" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="526" cy="201" r="4" fill="#16825D" stroke="none" stroke-width="1"/>
+  <text x="539" y="205" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="500" fill="#697586" text-anchor="start">In use</text>
+  <text x="521" y="244" font-family="Inter, Arial, sans-serif" font-size="28px" font-weight="650" fill="#101D35" text-anchor="start">846</text>
+  <text x="521" y="265" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#16825D" text-anchor="start">↑ 4.6%  vs last month</text>
+  <rect x="730" y="174" width="213" height="105" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="755" cy="201" r="4" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="768" y="205" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="500" fill="#697586" text-anchor="start">In store</text>
+  <text x="750" y="244" font-family="Inter, Arial, sans-serif" font-size="28px" font-weight="650" fill="#101D35" text-anchor="start">312</text>
+  <text x="750" y="265" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="start">Available to assign</text>
+  <rect x="959" y="174" width="213" height="105" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="984" cy="201" r="4" fill="#B7791F" stroke="none" stroke-width="1"/>
+  <text x="997" y="205" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="500" fill="#697586" text-anchor="start">Under repair</text>
+  <text x="979" y="244" font-family="Inter, Arial, sans-serif" font-size="28px" font-weight="650" fill="#101D35" text-anchor="start">94</text>
+  <text x="979" y="265" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="start">Needs attention</text>
+  <rect x="1188" y="174" width="213" height="105" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="1213" cy="201" r="4" fill="#697586" stroke="none" stroke-width="1"/>
+  <text x="1226" y="205" font-family="Inter, Arial, sans-serif" font-size="12px" font-weight="500" fill="#697586" text-anchor="start">Retired</text>
+  <text x="1208" y="244" font-family="Inter, Arial, sans-serif" font-size="28px" font-weight="650" fill="#101D35" text-anchor="start">32</text>
+  <text x="1208" y="265" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="start">Review disposal records</text>
+  <rect x="272" y="296" width="551" height="306" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="292" y="325" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="600" fill="#101D35" text-anchor="start">Assets by department</text>
+  <text x="292" y="345" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#697586" text-anchor="start">Current registered inventory</text>
+  <text x="785" y="326" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#2563EB" text-anchor="end">View report →</text>
+  <text x="292" y="370" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#172033" text-anchor="start">Computing</text>
+  <rect x="425" y="358" width="320" height="11" rx="6" fill="#EEF1F5" stroke="none" stroke-width="1"/>
+  <rect x="425" y="358" width="274.04" height="11" rx="6" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="775" y="370" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">442</text>
+  <text x="292" y="412" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#172033" text-anchor="start">Applied Sciences</text>
+  <rect x="425" y="400" width="320" height="11" rx="6" fill="#EEF1F5" stroke="none" stroke-width="1"/>
+  <rect x="425" y="400" width="212.04" height="11" rx="6" fill="#5286E8" stroke="none" stroke-width="1"/>
+  <text x="775" y="412" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">342</text>
+  <text x="292" y="454" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#172033" text-anchor="start">Administration</text>
+  <rect x="425" y="442" width="320" height="11" rx="6" fill="#EEF1F5" stroke="none" stroke-width="1"/>
+  <rect x="425" y="442" width="177.32" height="11" rx="6" fill="#7AA1EA" stroke="none" stroke-width="1"/>
+  <text x="775" y="454" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">286</text>
+  <text x="292" y="496" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#172033" text-anchor="start">Library</text>
+  <rect x="425" y="484" width="320" height="11" rx="6" fill="#EEF1F5" stroke="none" stroke-width="1"/>
+  <rect x="425" y="484" width="138.88" height="11" rx="6" fill="#A8C0EF" stroke="none" stroke-width="1"/>
+  <text x="775" y="496" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">224</text>
+  <text x="292" y="538" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="400" fill="#172033" text-anchor="start">Media Studies</text>
+  <rect x="425" y="526" width="320" height="11" rx="6" fill="#EEF1F5" stroke="none" stroke-width="1"/>
+  <rect x="425" y="526" width="107.26" height="11" rx="6" fill="#C8D6F3" stroke="none" stroke-width="1"/>
+  <text x="775" y="538" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="500" fill="#697586" text-anchor="end">173</text>
+  <rect x="839" y="296" width="567" height="306" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="859" y="325" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="600" fill="#101D35" text-anchor="start">Recent activity</text>
+  <text x="859" y="345" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#697586" text-anchor="start">Latest recorded actions</text>
+  <circle cx="861" cy="361" r="5" fill="#16825D" stroke="none" stroke-width="1"/>
+  <text x="878" y="360" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="550" fill="#172033" text-anchor="start">Asset COMP-PC-014 allotted to Maya Patel</text>
+  <text x="878" y="379" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">Jordan Lee · 12 min ago</text>
+  <path d="M878 395H1380" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="861" cy="414" r="5" fill="#2563EB" stroke="none" stroke-width="1"/>
+  <text x="878" y="413" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="550" fill="#172033" text-anchor="start">New asset registered · Digital microscope</text>
+  <text x="878" y="432" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">Jordan Lee · 48 min ago</text>
+  <path d="M878 448H1380" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="861" cy="467" r="5" fill="#B7791F" stroke="none" stroke-width="1"/>
+  <text x="878" y="466" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="550" fill="#172033" text-anchor="start">Maintenance completed · SCI-BAL-002</text>
+  <text x="878" y="485" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">A. Morgan · 2 hours ago</text>
+  <path d="M878 501H1380" stroke="#E4E9F0" stroke-width="1"/>
+  <circle cx="861" cy="520" r="5" fill="#697586" stroke="none" stroke-width="1"/>
+  <text x="878" y="519" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="550" fill="#172033" text-anchor="start">Asset returned to department store</text>
+  <text x="878" y="538" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="400" fill="#697586" text-anchor="start">Maya Patel · Yesterday</text>
+  <rect x="272" y="620" width="1134" height="253" rx="12" fill="#FFFFFF" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="292" y="649" font-family="Inter, Arial, sans-serif" font-size="15px" font-weight="600" fill="#101D35" text-anchor="start">Recently updated assets</text>
+  <rect x="273" y="680" width="1132" height="48" rx="0" fill="#FAFBFD" stroke="none" stroke-width="1"/>
+  <text x="290" y="709" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".5">ASSET TAG</text>
+  <text x="476.66" y="709" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".5">ASSET NAME</text>
+  <text x="751.1600000000001" y="709" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".5">DEPARTMENT</text>
+  <text x="970.7600000000001" y="709" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".5">LOCATION</text>
+  <text x="1168.4" y="709" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".5">STATUS</text>
+  <text x="1311.14" y="709" font-family="Inter, Arial, sans-serif" font-size="9px" font-weight="600" fill="#697586" text-anchor="start" letter-spacing=".5">UPDATED</text>
+  <path d="M288 728H1390" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="290" y="759" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#1D3557" text-anchor="start">COMP-PC-014</text>
+  <text x="476.66" y="759" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Workstation computer</text>
+  <text x="751.1600000000001" y="759" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Computing</text>
+  <text x="970.7600000000001" y="759" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Computing Lab 1</text>
+  <rect x="1168.4" y="742" width="64" height="23" rx="12" fill="#E9F6F0" stroke="none" stroke-width="1"/>
+  <text x="1200.4" y="757" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#16825D" text-anchor="middle">In use</text>
+  <text x="1311.14" y="759" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Today</text>
+  <path d="M288 776H1390" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="290" y="807" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#1D3557" text-anchor="start">SCI-MIC-001</text>
+  <text x="476.66" y="807" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Digital microscope</text>
+  <text x="751.1600000000001" y="807" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Applied Sciences</text>
+  <text x="970.7600000000001" y="807" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Science Lab 1</text>
+  <rect x="1168.4" y="790" width="64.2" height="23" rx="12" fill="#EFF6FF" stroke="none" stroke-width="1"/>
+  <text x="1200.5" y="805" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#1D3557" text-anchor="middle">In store</text>
+  <text x="1311.14" y="807" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Today</text>
+  <path d="M288 824H1390" stroke="#E4E9F0" stroke-width="1"/>
+  <text x="290" y="855" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="600" fill="#1D3557" text-anchor="start">SCI-BAL-002</text>
+  <text x="476.66" y="855" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Precision balance</text>
+  <text x="751.1600000000001" y="855" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Applied Sciences</text>
+  <text x="970.7600000000001" y="855" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Science Lab 2</text>
+  <rect x="1168.4" y="838" width="89.80000000000001" height="23" rx="12" fill="#FFF4E5" stroke="none" stroke-width="1"/>
+  <text x="1213.3000000000002" y="853" font-family="Inter, Arial, sans-serif" font-size="10px" font-weight="600" fill="#B7791F" text-anchor="middle">Under repair</text>
+  <text x="1311.14" y="855" font-family="Inter, Arial, sans-serif" font-size="11px" font-weight="400" fill="#172033" text-anchor="start">Yesterday</text>
+  <path d="M288 872H1390" stroke="#E4E9F0" stroke-width="1"/>
+  </g>
+</svg>
